@@ -1,0 +1,43 @@
+{
+  "name": "agh-voice-gemini",
+  "version": "2.1.2",
+  "description": "Gemini-powered voice transcription, translation, voice command hints, and timestamped meeting notes for Agnes Harness.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs"
+  ],
+  "license": "MIT",
+  "author": "Ali L Firozjaei",
+  "engines": {
+    "node": ">=20.3"
+  },
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "agnes-harness",
+    "voice-input",
+    "speech-to-text",
+    "dictation",
+    "gemini",
+    "google-ai-studio",
+    "persian",
+    "translation",
+    "meeting-notes"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ]
+  }
+}
